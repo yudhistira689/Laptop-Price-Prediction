@@ -1,0 +1,39 @@
+Conceptual Problems
+Jawab pertanyaan berikut:
+
+1. Jelaskan latar belakang adanya bagging dan cara kerja bagging !
+
+Latar belakang adanya bagging adalah karena machine learning
+sederhana tapi sering overfitting atau terlalu mengikuti data latih.
+
+tujuannya: 
+Untuk membuat model lebih stabil dan akurat dengan cara menggabungkan 
+model yang lemah menjadi satu model yang kuat.
+
+Cara kerja baaging 
+Data latih (train) dibagi menjadi beberapa subset secara acak. Pad tiap
+subset digunakan untuk melatih model yang sama. Setelah di latih semua model
+melakukan prediksi, dengan hasil akhir diambil dengan voting dan rata-rata.
+
+2. Jelaskan perbedaan cara kerja algoritma Random Forest dengan algoritma boosting yang Anda pilih !
+
+Random forest cara kerjanya membuat banyak pohon keputusan secara paralel.
+Tujuannya untuk mengurangi variasi (overfitting) dengan menggabungkan banyak model lemah. Pada saat penggabungan
+semua pohon memberi prediksi, lalu hasil akhirnya diambil rata - rata atau voting. Tapi semua pohon
+independen. Untuk kelebihan random forest lebih stabil dan cepat dilatih, cocok untuk data besar. Sedangkan Kelemahannya 
+bisa kurang akurat di banding boosting.
+
+Boosting cara kerjanya membuat pohon keputusan satu per satu tidak sekaligus bersamaan seperti random forest.
+Tujuan nya untuk mengurangi bias (underfitting) dengan memperbaiki kesalahan model sebelumnya. Tapi setiap pohon baru 
+tugasnya memperbaiki error dari pohon sebelumnya, lalu setelah diperbaiki hasilnya ditambah secara bertahap. Kalau di boosting
+setiap pohon saling ketergantungan dari pohon sebelumnya, berbeda dengan random forest yang independen. kelebihan boosting hasil lebih akurat 
+dan adaptif, tapi butuh tuning parameter supaya lebih akurat. Untuk Kelemahan proses bisa lebih lambat dibandingkan dengan random forest, dan bisa overfitting
+jika tidak dikontrol.
+
+Secara Singkatnya : 
+Random Forest adalah membangun banyak pohon acak secara bersamaan, lalu gabungkan hasilnya.
+Boosting adalah membangun pohon secara satu persatu dan tiap pohon belajar dari kesalahan pohon sebelumnya.
+
+3. Jelaskan apa yang dimaksud dengan Cross Validation !
+Cross Validation adalah metode untuk mengevaluasi performa model secara lebih akurat dengan
+cara membagi data menjadai beberapa bagian.

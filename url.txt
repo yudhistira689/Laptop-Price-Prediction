@@ -1,0 +1,2 @@
+https://deploymilstone2.streamlit.app/
+https://www.kaggle.com/datasets/muhammetvarl/laptop-price/code
